@@ -1,0 +1,15 @@
+create table if not exists loan_request_faqs(
+faq_id bigint not null,
+loan_product_type varchar(255) null,
+question_text varchar(255) null,
+answer_text varchar(255) null,
+applicable_customer_segment varchar(255) null,
+interest_rate_info varchar(255) null,
+processing_time_info varchar(255) null,
+eligibility_criteria varchar(255) null,
+required_documents varchar(255) null,
+last_reviewed_by varchar(255) null,
+last_reviewed_string varchar(255) null,
+created_by varchar(255) null,
+created_string varchar(255) null,
+constraint loan_request_faqs_pk primary key(faq_id));

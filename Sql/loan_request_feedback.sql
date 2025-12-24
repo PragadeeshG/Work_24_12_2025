@@ -1,0 +1,16 @@
+create table if not exists loan_request_feedback(
+feedback_id bigint not null,
+loan_application_id varchar(255) null,
+customer_id varchar(255) null,
+feedback_category varchar(255) null,
+rating_score bigint null,
+feedback_comments varchar(255) null,
+channel_used varchar(255) null,
+response_time_rating varchar(255) null,
+support_agent_name varchar(255) null,
+submitted_string varchar(255) null,
+acknowledge_by varchar(255) null,
+acknowledged_string varchar(255) null,
+resolution_status varchar(255) null,
+status varchar(255) null,
+constraint loan_request_feedback_pk primary key(feedback_id));
